@@ -1,0 +1,4 @@
+plotly>=5.0
+kaleido>=0.2
+numpy>=1.21
+matplotlib>=3.5
